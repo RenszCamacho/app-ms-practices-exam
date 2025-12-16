@@ -1,0 +1,262 @@
+[
+  {
+    "id": 41,
+    "domain": "Cargas de trabajo de IA",
+    "question": "Una empresa de manufactura utiliza cámaras en su línea de producción para capturar imágenes de productos terminados. La empresa necesita identificar productos defectuosos en tiempo real y desviarlos antes de que lleguen al empaque. ¿Qué combinación de servicios de Azure AI debería implementar la empresa?",
+    "options": [
+      "Azure AI Language para analizar descripciones de productos y Azure AI Speech para alertas de audio",
+      "Azure AI Vision para clasificación de imágenes y detección de objetos para identificar defectos",
+      "Azure OpenAI Service para generar informes de calidad automáticos",
+      "Azure AI Translator para traducir especificaciones de productos a múltiples idiomas"
+    ],
+    "correct": 1,
+    "explanation": "Azure AI Vision proporciona capacidades de clasificación de imágenes y detección de objetos que pueden identificar defectos visuales en productos en tiempo real, lo cual es esencial para control de calidad automatizado en líneas de producción."
+  },
+  {
+    "id": 42,
+    "domain": "IA Responsable",
+    "question": "Una institución financiera desarrolla un sistema de IA para aprobar automáticamente solicitudes de préstamos. Durante las pruebas, descubren que el sistema rechaza sistemáticamente más solicitudes de ciertos grupos demográficos. ¿Qué principio de IA responsable debe priorizar la institución para abordar este problema?",
+    "options": [
+      "Transparencia, para que los solicitantes entiendan cómo funciona el sistema",
+      "Equidad, para garantizar que el sistema trate a todos los grupos de manera justa",
+      "Privacidad y seguridad, para proteger los datos de los solicitantes",
+      "Inclusividad, para que el sistema esté disponible en múltiples idiomas"
+    ],
+    "correct": 1,
+    "explanation": "La equidad es el principio que garantiza que los sistemas de IA no discriminen ni perpetúen sesgos contra grupos específicos. El rechazo sistemático de ciertos grupos demográficos indica un problema de equidad que debe corregirse."
+  },
+  {
+    "id": 43,
+    "domain": "IA Generativa en Azure",
+    "question": "Una empresa de servicios legales quiere implementar un asistente de IA que ayude a los abogados a redactar documentos legales utilizando plantillas y precedentes de la empresa. La empresa requiere que todos los datos permanezcan privados y no se utilicen para entrenar modelos públicos. ¿Qué servicio de Azure debería usar?",
+    "options": [
+      "ChatGPT público con una API key",
+      "Azure OpenAI Service con acceso privado y protección de datos empresariales",
+      "Azure AI Language solo para análisis de texto",
+      "Un modelo de IA de código abierto sin conexión a internet"
+    ],
+    "correct": 1,
+    "explanation": "Azure OpenAI Service proporciona acceso a modelos potentes como GPT-4 con garantías empresariales de privacidad: los datos del cliente permanecen privados, no se comparten con OpenAI y no se utilizan para reentrenar modelos públicos."
+  },
+  {
+    "id": 44,
+    "domain": "Fundamentos de Machine Learning",
+    "question": "Un minorista en línea tiene un conjunto de datos históricos con miles de transacciones de clientes que incluyen: edad, ubicación, historial de compras, ingresos estimados y si abandonaron la plataforma (sí/no). La empresa quiere predecir qué clientes actuales probablemente abandonarán la plataforma en los próximos 6 meses. ¿Qué tipo de modelo de machine learning debería entrenar?",
+    "options": [
+      "Un modelo de regresión para predecir el valor numérico de abandono",
+      "Un modelo de clasificación para predecir si un cliente abandonará o no",
+      "Un modelo de clustering para agrupar clientes similares sin etiquetas",
+      "Un modelo de detección de anomalías para identificar comportamientos inusuales"
+    ],
+    "correct": 1,
+    "explanation": "Este es un problema de clasificación binaria porque el objetivo es predecir una de dos categorías discretas (abandonará: sí/no). Los datos históricos incluyen la etiqueta (si abandonaron), lo que lo hace supervisado, y la salida es categórica, no numérica continua."
+  },
+  {
+    "id": 45,
+    "domain": "Visión por Computadora",
+    "question": "Un hospital quiere digitalizar miles de formularios médicos escritos a mano por doctores para integrarlos en su sistema de registros electrónicos. Los formularios contienen texto manuscrito, casillas marcadas y firmas. ¿Qué capacidad de Azure AI Vision es más apropiada?",
+    "options": [
+      "Clasificación de imágenes para categorizar tipos de formularios",
+      "Reconocimiento óptico de caracteres (OCR) con capacidad de texto manuscrito",
+      "Detección de objetos para localizar elementos en los formularios",
+      "Análisis facial para identificar a los médicos que firmaron"
+    ],
+    "correct": 1,
+    "explanation": "Azure AI Vision OCR puede extraer texto tanto impreso como manuscrito de imágenes y documentos, convirtiéndolo en texto digital que puede ser almacenado en sistemas de registros electrónicos. Esta es la funcionalidad principal necesaria para digitalizar formularios manuscritos."
+  },
+  {
+    "id": 46,
+    "domain": "Procesamiento de Lenguaje Natural",
+    "question": "Una cadena hotelera internacional recibe miles de reseñas diarias en su sitio web en múltiples idiomas. La empresa quiere automatizar el proceso de: traducir todas las reseñas al inglés, identificar si son positivas o negativas, y extraer menciones específicas de servicios (spa, restaurante, habitaciones). ¿Qué servicios de Azure AI debería combinar?",
+    "options": [
+      "Solo Azure AI Translator para traducir las reseñas",
+      "Azure AI Language para análisis de sentimiento y reconocimiento de entidades, combinado con Azure AI Translator",
+      "Azure OpenAI Service exclusivamente para todas las tareas",
+      "Azure AI Vision para analizar capturas de pantalla de las reseñas"
+    ],
+    "correct": 1,
+    "explanation": "Esta solución requiere múltiples capacidades de NLP: Azure AI Translator para traducción de idiomas, análisis de sentimiento de Azure AI Language para clasificar reseñas como positivas/negativas, y reconocimiento de entidades para extraer menciones de servicios específicos."
+  },
+  {
+    "id": 47,
+    "domain": "Fundamentos de Machine Learning",
+    "question": "Una empresa de bienes raíces ha entrenado un modelo de machine learning para predecir precios de casas. El modelo tiene excelente rendimiento con los datos de entrenamiento (95% de precisión) pero rendimiento pobre con datos nuevos (65% de precisión). ¿Qué problema tiene el modelo?",
+    "options": [
+      "Underfitting - el modelo es demasiado simple",
+      "Overfitting - el modelo memorizó los datos de entrenamiento",
+      "El conjunto de validación es demasiado pequeño",
+      "Las características (features) no son relevantes"
+    ],
+    "correct": 1,
+    "explanation": "Overfitting ocurre cuando un modelo tiene excelente rendimiento en datos de entrenamiento pero bajo rendimiento en datos nuevos. Esto significa que el modelo memorizó patrones específicos de los datos de entrenamiento en lugar de aprender patrones generalizables."
+  },
+  {
+    "id": 48,
+    "domain": "IA Generativa en Azure",
+    "question": "Un departamento de recursos humanos quiere usar IA generativa para ayudar a filtrar currículums de candidatos. El equipo de ética de la empresa expresa preocupación sobre posibles sesgos en las recomendaciones del sistema. ¿Cuál es la mejor práctica que debería implementar el departamento?",
+    "options": [
+      "Usar el modelo de IA para generar recomendaciones automáticas finales sin revisión",
+      "Implementar revisión humana de todas las decisiones del sistema y monitoreo de sesgos",
+      "Entrenar el modelo solo con datos históricos de contrataciones exitosas",
+      "Usar únicamente modelos de código abierto sin filtros de contenido"
+    ],
+    "correct": 1,
+    "explanation": "La mejor práctica en IA responsable para decisiones de alto impacto como contratación es mantener supervisión humana (human-in-the-loop), monitorear el sistema regularmente para detectar sesgos y garantizar transparencia y rendición de cuentas en las decisiones."
+  },
+  {
+    "id": 49,
+    "domain": "Cargas de trabajo de IA",
+    "question": "Una empresa de telecomunicaciones recibe miles de llamadas de soporte técnico diariamente. Quieren crear un sistema que automáticamente: transcriba las llamadas a texto, identifique el problema principal del cliente, y sugiera artículos de la base de conocimientos relevantes a los agentes. ¿Qué tipo de carga de trabajo de IA describe mejor esta solución completa?",
+    "options": [
+      "Solo procesamiento de lenguaje natural",
+      "Una combinación de reconocimiento de voz, NLP y búsqueda de conocimiento",
+      "Solo IA conversacional",
+      "Únicamente minería de conocimiento"
+    ],
+    "correct": 1,
+    "explanation": "Esta solución requiere múltiples cargas de trabajo de IA: Azure AI Speech para transcribir audio a texto (speech-to-text), Azure AI Language para analizar el texto e identificar problemas (NLP), y capacidades de búsqueda de conocimiento para recuperar artículos relevantes."
+  },
+  {
+    "id": 50,
+    "domain": "IA Responsable",
+    "question": "Una aplicación de salud mental utiliza IA para proporcionar consejos de bienestar a usuarios. Durante las pruebas, el sistema ocasionalmente proporciona recomendaciones que podrían ser peligrosas para personas con condiciones específicas. ¿Qué principio de IA responsable es más relevante para este problema?",
+    "options": [
+      "Inclusividad - garantizar que todos puedan usar la aplicación",
+      "Confiabilidad y seguridad - garantizar que el sistema no cause daño",
+      "Transparencia - explicar cómo funciona el sistema",
+      "Equidad - tratar a todos los usuarios por igual"
+    ],
+    "correct": 1,
+    "explanation": "Confiabilidad y seguridad es el principio más crítico cuando los sistemas de IA operan en dominios sensibles como la salud. El sistema debe ser confiable y no proporcionar recomendaciones que puedan causar daño, especialmente en aplicaciones de salud mental."
+  },
+  {
+    "id": 51,
+    "domain": "IA Generativa en Azure",
+    "question": "Una empresa de software quiere implementar un copiloto de código que ayude a los desarrolladores a escribir código más rápido sugiriendo completaciones basadas en el contexto. La empresa tiene políticas estrictas de que el código propietario nunca debe salir de su entorno. ¿Qué arquitectura debería implementar?",
+    "options": [
+      "Usar un modelo público de GitHub Copilot sin configuración adicional",
+      "Implementar Azure OpenAI Service con políticas de retención de datos y aislamiento de red",
+      "Desarrollar un modelo completamente desde cero sin servicios cloud",
+      "Usar APIs públicas de OpenAI con cifrado básico"
+    ],
+    "correct": 1,
+    "explanation": "Azure OpenAI Service permite configurar políticas estrictas de privacidad y retención de datos, mantener el código dentro del entorno de Azure, y no utilizar los datos del cliente para entrenar modelos. Esto cumple con los requisitos de seguridad empresarial."
+  },
+  {
+    "id": 52,
+    "domain": "Visión por Computadora",
+    "question": "Una ciudad quiere implementar un sistema de estacionamiento inteligente que cuente cuántos espacios están ocupados en tiempo real en múltiples estacionamientos usando cámaras. El sistema debe identificar cada vehículo, su posición exacta, y si el espacio está ocupado o vacío. ¿Qué tipo de modelo de visión por computadora es más apropiado?",
+    "options": [
+      "Clasificación de imágenes - para clasificar fotos como 'estacionamiento lleno' o 'estacionamiento vacío'",
+      "Detección de objetos - para localizar y contar vehículos individuales en posiciones específicas",
+      "OCR - para leer matrículas únicamente",
+      "Segmentación semántica - para identificar áreas de asfalto versus vehículos"
+    ],
+    "correct": 1,
+    "explanation": "La detección de objetos no solo identifica la presencia de objetos (vehículos) sino que también proporciona sus ubicaciones exactas mediante cuadros delimitadores (bounding boxes), permitiendo contar vehículos individuales y mapearlos a espacios específicos de estacionamiento."
+  },
+  {
+    "id": 53,
+    "domain": "Procesamiento de Lenguaje Natural",
+    "question": "Un bufete de abogados procesa miles de contratos y necesita identificar automáticamente cláusulas específicas (como términos de pago, penalizaciones, fechas de vencimiento) y extraer sus valores. ¿Qué capacidad de Azure AI Language es más apropiada?",
+    "options": [
+      "Análisis de sentimiento para determinar si los términos son favorables",
+      "Reconocimiento de entidades nombradas (NER) personalizado para entidades específicas del dominio legal",
+      "Traducción de documentos para convertir contratos a otros idiomas",
+      "Extracción de frases clave para resumir contratos"
+    ],
+    "correct": 1,
+    "explanation": "El reconocimiento de entidades nombradas (NER), especialmente cuando se personaliza para el dominio legal, puede identificar y extraer entidades específicas como fechas, montos monetarios, términos contractuales y cláusulas específicas de documentos legales estructurados."
+  },
+  {
+    "id": 54,
+    "domain": "Fundamentos de Machine Learning",
+    "question": "Una empresa minorista tiene datos de compras de clientes pero no tiene etiquetas sobre segmentos de clientes. Quieren identificar grupos naturales de clientes con comportamientos de compra similares para personalizar campañas de marketing. ¿Qué enfoque de machine learning debería usar?",
+    "options": [
+      "Aprendizaje supervisado con clasificación",
+      "Aprendizaje supervisado con regresión",
+      "Aprendizaje no supervisado con clustering (agrupamiento)",
+      "Aprendizaje por refuerzo"
+    ],
+    "correct": 2,
+    "explanation": "El clustering es una técnica de aprendizaje no supervisado que agrupa datos en conjuntos basándose en similitudes sin necesidad de etiquetas predefinidas. Es ideal para segmentación de clientes cuando no se tienen categorías establecidas previamente."
+  },
+  {
+    "id": 55,
+    "domain": "IA Generativa en Azure",
+    "question": "Una organización educativa quiere crear un tutor virtual que responda preguntas de estudiantes basándose exclusivamente en el contenido de sus libros de texto y materiales de curso aprobados. El sistema no debe generar información que no esté en estos documentos. ¿Qué técnica debería implementar?",
+    "options": [
+      "Fine-tuning completo del modelo con los materiales de curso",
+      "Retrieval Augmented Generation (RAG) para anclar respuestas en documentos específicos",
+      "Usar el modelo base sin modificaciones y confiar en prompts",
+      "Crear un modelo completamente nuevo desde cero"
+    ],
+    "correct": 1,
+    "explanation": "RAG (Retrieval Augmented Generation) es la técnica apropiada cuando se necesita que las respuestas estén fundamentadas (grounded) en documentos específicos. El sistema recupera información relevante de los materiales de curso y la usa para generar respuestas, reduciendo alucinaciones."
+  },
+  {
+    "id": 56,
+    "domain": "Cargas de trabajo de IA",
+    "question": "Una plataforma de e-learning quiere implementar una característica que permita a los estudiantes hacer preguntas de voz en su idioma nativo y recibir respuestas de audio traducidas automáticamente a su idioma. ¿Qué servicios de Azure AI debería combinar la plataforma?",
+    "options": [
+      "Solo Azure AI Speech para reconocimiento de voz",
+      "Azure AI Speech para speech-to-text, Azure AI Language para comprensión, Azure AI Translator para traducción, y Azure AI Speech para text-to-speech",
+      "Solo Azure OpenAI Service para todas las capacidades",
+      "Azure AI Vision para analizar expresiones faciales durante las preguntas"
+    ],
+    "correct": 1,
+    "explanation": "Esta solución multilingüe de voz requiere: Azure AI Speech (speech-to-text) para transcribir la pregunta, Azure AI Language para entender la intención, Azure AI Translator para traducir, y Azure AI Speech (text-to-speech) para generar la respuesta en audio."
+  },
+  {
+    "id": 57,
+    "domain": "IA Responsable",
+    "question": "Una empresa de seguros implementa un sistema de IA para calcular primas de seguros de auto. Los reguladores requieren que la empresa pueda explicar cómo se calculó cada prima específica a los clientes. ¿Qué principio de IA responsable es más relevante para este requisito regulatorio?",
+    "options": [
+      "Equidad - tratar a todos los clientes por igual",
+      "Transparencia - explicar cómo el sistema toma decisiones",
+      "Privacidad y seguridad - proteger datos de clientes",
+      "Inclusividad - garantizar acceso para todos"
+    ],
+    "correct": 1,
+    "explanation": "Transparencia es el principio que requiere que los sistemas de IA sean explicables y que las personas puedan entender cómo se toman las decisiones. Esto es especialmente importante en contextos regulados como seguros y finanzas."
+  },
+  {
+    "id": 58,
+    "domain": "Visión por Computadora",
+    "question": "Una empresa de logística quiere automatizar la clasificación de paquetes en su centro de distribución. Los paquetes vienen en diferentes tamaños y llevan etiquetas con códigos de barras, números de seguimiento y direcciones. El sistema debe leer esta información y dirigir cada paquete a la bahía de carga correcta. ¿Qué combinación de capacidades de Azure AI Vision debería usar?",
+    "options": [
+      "Solo clasificación de imágenes para categorizar paquetes por tamaño",
+      "OCR para leer texto y códigos, combinado con detección de objetos para localizar paquetes",
+      "Solo detección facial para identificar trabajadores",
+      "Análisis de video en tiempo real sin capacidades de lectura de texto"
+    ],
+    "correct": 1,
+    "explanation": "Esta solución requiere OCR para extraer texto de etiquetas, códigos de barras y números de seguimiento, combinado con detección de objetos para localizar y rastrear paquetes individuales en el sistema de clasificación automatizado."
+  },
+  {
+    "id": 59,
+    "domain": "Fundamentos de Machine Learning",
+    "question": "Una cadena de supermercados quiere predecir las ventas diarias exactas de pan fresco en cada tienda para optimizar la producción y reducir desperdicio. Tienen datos históricos de ventas, clima, eventos locales y días festivos. ¿Qué tipo de modelo de machine learning debería entrenar?",
+    "options": [
+      "Clasificación - para categorizar ventas como 'altas', 'medias' o 'bajas'",
+      "Regresión - para predecir el número exacto de unidades vendidas",
+      "Clustering - para agrupar tiendas con patrones similares",
+      "Detección de anomalías - para identificar días inusuales"
+    ],
+    "correct": 1,
+    "explanation": "La regresión se utiliza para predecir valores numéricos continuos. En este caso, predecir ventas diarias exactas (un número específico de unidades) requiere un modelo de regresión que pueda generar predicciones numéricas precisas."
+  },
+  {
+    "id": 60,
+    "domain": "IA Generativa en Azure",
+    "question": "Una empresa farmacéutica quiere usar IA generativa para ayudar a redactar informes de investigación científica, pero debe garantizar que el sistema no genere afirmaciones médicas falsas o peligrosas. ¿Qué estrategia de implementación es más apropiada?",
+    "options": [
+      "Usar modelos de IA generativa sin restricciones para máxima creatividad",
+      "Implementar filtros de contenido, validación por expertos humanos y RAG con literatura científica verificada",
+      "Confiar únicamente en prompts bien diseñados sin otras medidas",
+      "Usar solo modelos entrenados hace más de 5 años para garantizar estabilidad"
+    ],
+    "correct": 1,
+    "explanation": "En dominios críticos como farmacéutica, se requiere un enfoque multicapa: filtros de contenido para detectar información potencialmente dañina, RAG para anclar respuestas en literatura científica verificada, y validación humana por expertos antes de usar el contenido generado."
+  }
+]
