@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "domain": "Cargas de trabajo de IA y consideraciones",
+    "question": "Una empresa de comercio electrónico quiere implementar un sistema que pueda identificar productos en imágenes subidas por los usuarios y clasificarlos automáticamente en categorías. ¿Qué tipo de carga de trabajo de IA describe mejor este escenario?",
+    "options": [
+      "Procesamiento de lenguaje natural",
+      "Visión por computadora",
+      "IA conversacional",
+      "Minería de conocimiento"
+    ],
+    "correct": 1,
+    "explanation": "La visión por computadora se utiliza para analizar contenido visual, incluyendo la clasificación de imágenes y la detección de objetos. Este escenario requiere identificar y clasificar productos en imágenes, lo cual es una tarea típica de visión por computadora."
+  },
+  {
+    "id": 2,
+    "domain": "IA Responsable",
+    "question": "Está diseñando un sistema de IA que empodera a todas las personas, incluidas aquellas con discapacidades auditivas, visuales y de otro tipo. ¿Qué principio rector de Microsoft para la IA responsable representa mejor este enfoque?",
+    "options": [
+      "Equidad",
+      "Inclusividad",
+      "Confiabilidad y seguridad",
+      "Transparencia"
+    ],
+    "correct": 1,
+    "explanation": "La inclusividad es el principio que garantiza que los sistemas de IA beneficien a todas las personas, independientemente de sus capacidades físicas, y considera las necesidades de grupos diversos, incluidas las personas con discapacidades."
+  },
+  {
+    "id": 3,
+    "domain": "Fundamentos de Machine Learning",
+    "question": "Una cadena de tiendas minoristas quiere predecir las ventas diarias futuras basándose en datos históricos de ventas, clima y eventos locales. ¿Qué tipo de técnica de machine learning es más apropiada?",
+    "options": [
+      "Clasificación",
+      "Agrupamiento (Clustering)",
+      "Regresión",
+      "Procesamiento de lenguaje natural"
+    ],
+    "correct": 2,
+    "explanation": "La regresión se utiliza para predecir valores numéricos continuos. En este caso, predecir ventas diarias (un valor numérico) basándose en variables históricas es un escenario clásico de regresión."
+  },
+  {
+    "id": 4,
+    "domain": "Machine Learning en Azure",
+    "question": "Necesita entrenar un modelo de machine learning pero tiene conocimientos limitados de ciencia de datos y programación. ¿Qué característica de Azure Machine Learning debería utilizar?",
+    "options": [
+      "Cuadernos de Jupyter personalizados",
+      "Machine Learning automatizado (AutoML)",
+      "Diseñador de Azure ML con scripting Python",
+      "Clústeres de GPU personalizados"
+    ],
+    "correct": 1,
+    "explanation": "El Machine Learning automatizado (AutoML) permite a usuarios con conocimientos limitados de ciencia de datos crear modelos de ML automáticamente. AutoML prueba múltiples algoritmos y preprocesamiento para encontrar el mejor modelo sin requerir código extenso."
+  },
+  {
+    "id": 5,
+    "domain": "Conceptos de Machine Learning",
+    "question": "En un conjunto de datos de machine learning para predecir si un cliente comprará un producto, tiene columnas para edad, ingresos, historial de navegación y si realizó una compra. ¿Cuál es la etiqueta (label)?",
+    "options": [
+      "Edad",
+      "Ingresos",
+      "Historial de navegación",
+      "Si realizó una compra"
+    ],
+    "correct": 3,
+    "explanation": "La etiqueta es el valor que el modelo intenta predecir. En este caso, 'si realizó una compra' es lo que queremos predecir, mientras que edad, ingresos e historial de navegación son las características (features) utilizadas para hacer esa predicción."
+  },
+  {
+    "id": 6,
+    "domain": "Visión por Computadora",
+    "question": "Una aplicación necesita extraer texto impreso y escrito a mano de recibos escaneados para procesamiento automatizado. ¿Qué tipo de solución de visión por computadora se requiere?",
+    "options": [
+      "Clasificación de imágenes",
+      "Detección de objetos",
+      "Reconocimiento óptico de caracteres (OCR)",
+      "Detección facial"
+    ],
+    "correct": 2,
+    "explanation": "El reconocimiento óptico de caracteres (OCR) es la tecnología que convierte texto en imágenes (impreso o escrito a mano) en texto digital que puede ser procesado por computadoras. Es ideal para extraer texto de documentos escaneados como recibos."
+  },
+  {
+    "id": 7,
+    "domain": "Azure AI Vision",
+    "question": "Necesita implementar una solución que pueda leer matrículas de vehículos en imágenes de vigilancia. ¿Qué servicio de Azure AI debería usar?",
+    "options": [
+      "Azure AI Speech",
+      "Azure AI Language",
+      "Azure AI Vision",
+      "Azure AI Translator"
+    ],
+    "correct": 2,
+    "explanation": "Azure AI Vision proporciona capacidades de OCR y análisis de imágenes, incluyendo la lectura de texto en imágenes. Puede extraer texto de matrículas de vehículos en imágenes de vigilancia."
+  },
+  {
+    "id": 8,
+    "domain": "Procesamiento de Lenguaje Natural",
+    "question": "Una empresa quiere analizar miles de reseñas de clientes para determinar si son positivas, negativas o neutras. ¿Qué característica de NLP debería usar?",
+    "options": [
+      "Extracción de frases clave",
+      "Reconocimiento de entidades",
+      "Análisis de sentimiento",
+      "Traducción"
+    ],
+    "correct": 2,
+    "explanation": "El análisis de sentimiento determina si el texto expresa opiniones positivas, negativas o neutras. Es la técnica apropiada para clasificar reseñas de clientes según su sentimiento."
+  },
+  {
+    "id": 9,
+    "domain": "Azure AI Language",
+    "question": "Está desarrollando un chatbot que necesita comprender la intención del usuario cuando escribe 'Quiero reservar un vuelo a Madrid mañana'. ¿Qué capacidad de Azure AI Language es más relevante?",
+    "options": [
+      "Análisis de sentimiento",
+      "Traducción de texto",
+      "Modelado de lenguaje y comprensión conversacional",
+      "Síntesis de voz"
+    ],
+    "correct": 2,
+    "explanation": "El modelado de lenguaje y la comprensión conversacional (anteriormente LUIS) permiten a las aplicaciones entender la intención del usuario y extraer información clave (como destino y fecha) de la entrada en lenguaje natural."
+  },
+  {
+    "id": 10,
+    "domain": "Azure AI Speech",
+    "question": "Una aplicación de accesibilidad necesita convertir texto escrito en audio hablado para usuarios con discapacidad visual. ¿Qué capacidad de Azure AI Speech debe implementar?",
+    "options": [
+      "Reconocimiento de voz (Speech-to-Text)",
+      "Traducción de voz",
+      "Síntesis de voz (Text-to-Speech)",
+      "Identificación de hablante"
+    ],
+    "correct": 2,
+    "explanation": "La síntesis de voz (Text-to-Speech) convierte texto escrito en audio hablado. Es la tecnología apropiada para aplicaciones de accesibilidad que necesitan leer texto en voz alta para usuarios con discapacidad visual."
+  },
+  {
+    "id": 11,
+    "domain": "IA Generativa - Conceptos",
+    "question": "¿Cuál de las siguientes opciones describe mejor un modelo de IA generativa?",
+    "options": [
+      "Un modelo que clasifica datos existentes en categorías predefinidas",
+      "Un modelo que predice valores numéricos basándose en datos históricos",
+      "Un modelo que crea contenido nuevo como texto, imágenes o código basándose en patrones aprendidos",
+      "Un modelo que detecta anomalías en conjuntos de datos"
+    ],
+    "correct": 2,
+    "explanation": "Los modelos de IA generativa están diseñados para crear contenido nuevo (texto, imágenes, código, audio) basándose en patrones aprendidos durante el entrenamiento, a diferencia de los modelos discriminativos que clasifican o predicen basándose en datos existentes."
+  },
+  {
+    "id": 12,
+    "domain": "IA Generativa - Escenarios",
+    "question": "Una empresa quiere utilizar IA para generar descripciones de productos automáticamente basándose en especificaciones técnicas. ¿Qué escenario común de IA generativa representa esto?",
+    "options": [
+      "Clasificación de texto",
+      "Generación de lenguaje natural",
+      "Reconocimiento de entidades",
+      "Análisis de sentimiento"
+    ],
+    "correct": 1,
+    "explanation": "La generación de lenguaje natural es un escenario común de IA generativa donde los modelos crean texto nuevo y coherente. Generar descripciones de productos a partir de especificaciones es un caso de uso típico de generación de lenguaje natural."
+  },
+  {
+    "id": 13,
+    "domain": "Azure OpenAI Service",
+    "question": "¿Qué característica de Azure OpenAI Service permite a las organizaciones utilizar modelos como GPT-4 mientras mantienen sus datos seguros y conformes con regulaciones corporativas?",
+    "options": [
+      "Los modelos se entrenan automáticamente con los datos del cliente",
+      "Los datos del cliente se mantienen dentro del entorno de Azure sin enviar a OpenAI",
+      "Todos los datos se comparten públicamente para mejorar los modelos",
+      "Los modelos solo funcionan sin conexión a internet"
+    ],
+    "correct": 1,
+    "explanation": "Azure OpenAI Service proporciona acceso a modelos de OpenAI potentes como GPT-4, pero con las ventajas de seguridad, privacidad y cumplimiento empresarial de Azure. Los datos del cliente permanecen dentro del entorno de Azure y no se utilizan para reentrenar modelos de OpenAI."
+  },
+  {
+    "id": 14,
+    "domain": "Azure AI Foundry",
+    "question": "Está desarrollando una aplicación de IA generativa y necesita una plataforma que permita explorar, personalizar y desplegar múltiples modelos de IA. ¿Qué servicio de Azure proporciona estas capacidades?",
+    "options": [
+      "Azure Machine Learning Studio",
+      "Azure AI Foundry (anteriormente Azure AI Studio)",
+      "Azure Cognitive Services",
+      "Azure Bot Service"
+    ],
+    "correct": 1,
+    "explanation": "Azure AI Foundry (anteriormente Azure AI Studio) es una plataforma unificada para desarrollar aplicaciones de IA generativa. Permite explorar modelos, personalizar soluciones, probar prompts y desplegar aplicaciones de IA de manera integrada."
+  },
+  {
+    "id": 15,
+    "domain": "Catálogo de Modelos de Azure AI",
+    "question": "Necesita encontrar un modelo de IA preentrenado para una tarea específica de procesamiento de imágenes sin tener que entrenar su propio modelo desde cero. ¿Qué característica de Azure debería explorar?",
+    "options": [
+      "Azure DevOps",
+      "Catálogo de modelos de Azure AI Foundry",
+      "Azure Container Registry",
+      "Azure Marketplace para software"
+    ],
+    "correct": 1,
+    "explanation": "El catálogo de modelos de Azure AI Foundry ofrece una colección de modelos preentrenados de código abierto y de terceros para diversas tareas de IA. Permite a los desarrolladores explorar, probar y desplegar modelos sin entrenarlos desde cero."
+  },
+  {
+    "id": 16,
+    "domain": "IA Responsable en IA Generativa",
+    "question": "Al implementar un sistema de IA generativa para generación de contenido, ¿cuál de las siguientes consideraciones de IA responsable es específicamente importante?",
+    "options": [
+      "Garantizar que el contenido generado no incluya información dañina o sesgada",
+      "Usar solo modelos de código abierto",
+      "Implementar el sistema en servidores locales únicamente",
+      "Entrenar modelos solo con datos públicos"
+    ],
+    "correct": 0,
+    "explanation": "En IA generativa, es crucial garantizar que el contenido generado sea seguro, preciso y no perpetúe sesgos o genere información dañina, engañosa o inapropiada. Esto incluye implementar filtros de contenido, validación y supervisión continua."
+  },
+  {
+    "id": 17,
+    "domain": "Arquitectura Transformer",
+    "question": "Los modelos de lenguaje grandes como GPT utilizan una arquitectura específica que ha revolucionado el procesamiento del lenguaje natural. ¿Qué arquitectura es esta?",
+    "options": [
+      "Redes neuronales convolucionales (CNN)",
+      "Redes neuronales recurrentes (RNN)",
+      "Arquitectura Transformer",
+      "Redes generativas antagónicas (GAN)"
+    ],
+    "correct": 2,
+    "explanation": "La arquitectura Transformer, introducida en 2017, utiliza mecanismos de atención para procesar secuencias de datos. Es la base de modelos modernos de lenguaje como GPT, BERT y otros modelos de IA generativa por su eficiencia y capacidad para capturar dependencias a largo plazo."
+  },
+  {
+    "id": 18,
+    "domain": "Deep Learning",
+    "question": "¿Cuál de las siguientes características distingue el deep learning de los enfoques tradicionales de machine learning?",
+    "options": [
+      "Utiliza únicamente algoritmos de árbol de decisión",
+      "Requiere conjuntos de datos pequeños para funcionar eficazmente",
+      "Utiliza redes neuronales con múltiples capas ocultas para aprender representaciones jerárquicas",
+      "Solo funciona con datos estructurados en tablas"
+    ],
+    "correct": 2,
+    "explanation": "El deep learning se caracteriza por el uso de redes neuronales profundas con múltiples capas ocultas. Estas capas permiten al modelo aprender representaciones jerárquicas de características, desde patrones simples en capas iniciales hasta conceptos complejos en capas profundas."
+  },
+  {
+    "id": 19,
+    "domain": "Clustering",
+    "question": "Una empresa de marketing quiere segmentar a sus clientes en grupos basándose en patrones de compra, pero no tiene categorías predefinidas. ¿Qué tipo de técnica de machine learning es apropiada?",
+    "options": [
+      "Clasificación supervisada",
+      "Regresión",
+      "Agrupamiento (Clustering)",
+      "Análisis de sentimiento"
+    ],
+    "correct": 2,
+    "explanation": "El agrupamiento (clustering) es una técnica de aprendizaje no supervisado que agrupa datos en conjuntos basándose en similitudes, sin necesidad de categorías predefinidas. Es ideal para segmentación de clientes cuando no se tienen grupos establecidos previamente."
+  },
+  {
+    "id": 20,
+    "domain": "Azure AI Services - Integración",
+    "question": "Una organización está construyendo una aplicación que necesita: analizar sentimientos en reseñas de texto, transcribir audio de llamadas de clientes y detectar objetos en imágenes de productos. ¿Qué enfoque de Azure AI es más eficiente?",
+    "options": [
+      "Utilizar Azure AI Language para todas las tareas",
+      "Desarrollar modelos personalizados para cada tarea desde cero",
+      "Utilizar múltiples servicios de Azure AI: Azure AI Language, Azure AI Speech y Azure AI Vision",
+      "Utilizar solo Azure OpenAI Service para todas las capacidades"
+    ],
+    "correct": 2,
+    "explanation": "Diferentes servicios de Azure AI están especializados en diferentes tareas. Azure AI Language maneja análisis de texto, Azure AI Speech maneja audio, y Azure AI Vision maneja imágenes. Utilizar el servicio apropiado para cada tarea proporciona las mejores capacidades y rendimiento."
+  }
+]

@@ -1,0 +1,257 @@
+[
+  {
+    "id": 21,
+    "domain": "IA Generativa - Azure OpenAI Service",
+    "question": "Una empresa quiere generar imágenes originales de productos a partir de descripciones de texto para su catálogo en línea. ¿Qué modelo de Azure OpenAI Service debe utilizar?",
+    "options": ["GPT-4", "DALL-E", "GPT-3.5 Turbo", "Codex"],
+    "correct": 1,
+    "explanation": "DALL-E es el modelo específicamente diseñado para generar imágenes a partir de descripciones de texto. GPT-4 y GPT-3.5 Turbo son modelos de lenguaje para texto, y Codex está orientado a código."
+  },
+  {
+    "id": 22,
+    "domain": "Filtrado de Contenido y Seguridad",
+    "question": "Ha implementado un chatbot con Azure OpenAI Service y necesita evitar que genere contenido ofensivo o inapropiado. ¿Qué característica debe configurar?",
+    "options": [
+      "Ingeniería de prompts",
+      "Filtros de contenido (Content filtering)",
+      "Fine-tuning del modelo",
+      "Monitoreo de abuso"
+    ],
+    "correct": 1,
+    "explanation": "Los filtros de contenido (Content filtering) son sistemas de seguridad específicos que analizan tanto las entradas como las salidas en tiempo real para detectar y bloquear contenido dañino, incluyendo discurso de odio y violencia."
+  },
+  {
+    "id": 23,
+    "domain": "Azure AI Language - NER",
+    "question": "Está procesando contratos legales y necesita extraer automáticamente nombres de personas, organizaciones y ubicaciones mencionadas. ¿Qué capacidad de Azure AI Language debe usar?",
+    "options": [
+      "Análisis de sentimiento",
+      "Reconocimiento de entidades nombradas (NER)",
+      "Extracción de frases clave",
+      "Traducción de documentos"
+    ],
+    "correct": 1,
+    "explanation": "El reconocimiento de entidades nombradas (Named Entity Recognition - NER) identifica y clasifica entidades específicas en texto como personas, organizaciones, ubicaciones, fechas y otros tipos de datos estructurados."
+  },
+  {
+    "id": 24,
+    "domain": "Azure Machine Learning - Conjuntos de datos",
+    "question": "Al entrenar un modelo de machine learning, divide sus datos en dos conjuntos: uno para entrenar el modelo y otro para verificar su rendimiento. ¿Cómo se llama el segundo conjunto?",
+    "options": [
+      "Conjunto de características",
+      "Conjunto de prueba o validación",
+      "Conjunto de etiquetas",
+      "Conjunto de entrenamiento secundario"
+    ],
+    "correct": 1,
+    "explanation": "El conjunto de prueba o validación se utiliza para evaluar el rendimiento del modelo en datos que no vio durante el entrenamiento, lo que ayuda a determinar qué tan bien el modelo generaliza a datos nuevos."
+  },
+  {
+    "id": 25,
+    "domain": "Azure AI Vision - Detección de objetos",
+    "question": "Una tienda de comestibles quiere implementar un sistema que identifique y cuente automáticamente diferentes productos en los estantes a partir de imágenes de cámaras. ¿Qué tipo de solución de visión por computadora necesita?",
+    "options": [
+      "Clasificación de imágenes",
+      "Detección de objetos",
+      "Reconocimiento óptico de caracteres",
+      "Análisis facial"
+    ],
+    "correct": 1,
+    "explanation": "La detección de objetos no solo identifica qué objetos están presentes en una imagen, sino que también localiza su posición y puede contar múltiples instancias del mismo objeto, lo cual es ideal para inventario de productos."
+  },
+  {
+    "id": 26,
+    "domain": "Azure AI Speech - Traducción de voz",
+    "question": "Necesita desarrollar una aplicación de videoconferencia que traduzca automáticamente el habla de un participante en inglés a español en tiempo real. ¿Qué capacidad de Azure AI Speech es más apropiada?",
+    "options": [
+      "Reconocimiento de voz (Speech-to-Text)",
+      "Síntesis de voz (Text-to-Speech)",
+      "Traducción de voz (Speech Translation)",
+      "Identificación de hablante"
+    ],
+    "correct": 2,
+    "explanation": "La traducción de voz (Speech Translation) convierte el habla en un idioma directamente a habla en otro idioma, ideal para traducción en tiempo real en escenarios como videoconferencias multilingües."
+  },
+  {
+    "id": 27,
+    "domain": "IA Responsable - Privacidad y Seguridad",
+    "question": "Una aplicación de IA médica procesa datos sensibles de pacientes. ¿Cuál de los siguientes principios de IA responsable debe ser la prioridad máxima?",
+    "options": [
+      "Inclusividad",
+      "Privacidad y seguridad",
+      "Transparencia",
+      "Equidad"
+    ],
+    "correct": 1,
+    "explanation": "Privacidad y seguridad es el principio fundamental cuando se trabaja con datos sensibles o personales. En contextos médicos, proteger la información del paciente es un requisito legal y ético prioritario."
+  },
+  {
+    "id": 28,
+    "domain": "Fine-tuning de modelos",
+    "question": "Su organización quiere personalizar un modelo GPT de Azure OpenAI Service para que entienda terminología y contexto específicos de su industria. ¿Qué proceso debe realizar?",
+    "options": [
+      "Completación (Completion)",
+      "Fine-tuning (Ajuste fino)",
+      "Ingeniería de prompts",
+      "Embeddings"
+    ],
+    "correct": 1,
+    "explanation": "El fine-tuning es el proceso de continuar entrenando un modelo preentrenado con datos específicos de tu dominio, creando un modelo personalizado que se adapta mejor a tareas o vocabulario específico de tu industria."
+  },
+  {
+    "id": 29,
+    "domain": "Azure AI Face - Detección facial",
+    "question": "Una aplicación de seguridad necesita detectar si hay personas presentes en una imagen de vigilancia y determinar sus características aproximadas como edad y emociones. ¿Qué servicio de Azure AI debe utilizar?",
+    "options": [
+      "Azure AI Vision",
+      "Azure AI Face",
+      "Azure AI Custom Vision",
+      "Azure AI Video Indexer"
+    ],
+    "correct": 1,
+    "explanation": "Azure AI Face está específicamente diseñado para detectar rostros humanos en imágenes y analizar atributos faciales como edad estimada, emociones, género aparente y otros rasgos faciales."
+  },
+  {
+    "id": 30,
+    "domain": "Clasificación vs Regresión",
+    "question": "Un banco quiere predecir si un cliente solicitará un préstamo (sí o no) basándose en su historial financiero. ¿Qué tipo de problema de machine learning es este?",
+    "options": [
+      "Regresión",
+      "Clasificación",
+      "Agrupamiento (Clustering)",
+      "Detección de anomalías"
+    ],
+    "correct": 1,
+    "explanation": "La clasificación se usa cuando el objetivo es predecir una categoría o clase discreta (en este caso, sí/no). La regresión, en cambio, se usa para predecir valores numéricos continuos."
+  },
+  {
+    "id": 31,
+    "domain": "Azure AI Foundry - Catálogo de modelos",
+    "question": "Está explorando diferentes modelos de IA de código abierto para una tarea específica sin tener que entrenarlos desde cero. ¿Qué característica de Azure AI Foundry le permite hacer esto?",
+    "options": [
+      "Azure Machine Learning Studio",
+      "Catálogo de modelos de Azure AI Foundry",
+      "Azure DevOps",
+      "Azure Container Registry"
+    ],
+    "correct": 1,
+    "explanation": "El catálogo de modelos de Azure AI Foundry proporciona acceso a una colección curada de modelos preentrenados de código abierto y de terceros que pueden ser explorados, probados y desplegados sin entrenamiento desde cero."
+  },
+  {
+    "id": 32,
+    "domain": "IA Responsable - Rendición de cuentas",
+    "question": "Una empresa implementa un sistema de IA para decisiones de contratación y establece un comité de supervisión humana para revisar las decisiones del sistema. ¿Qué principio de IA responsable representa esto?",
+    "options": [
+      "Transparencia",
+      "Equidad",
+      "Rendición de cuentas (Accountability)",
+      "Inclusividad"
+    ],
+    "correct": 2,
+    "explanation": "La rendición de cuentas (Accountability) establece que debe haber personas responsables del funcionamiento de los sistemas de IA. Incluir supervisión humana y mecanismos de revisión es una implementación clave de este principio."
+  },
+  {
+    "id": 33,
+    "domain": "Procesamiento de documentos",
+    "question": "Una empresa necesita extraer automáticamente información estructurada de facturas (como números de factura, fechas, totales) de miles de documentos escaneados en diferentes formatos. ¿Qué tipo de carga de trabajo de IA es más apropiado?",
+    "options": [
+      "Procesamiento de lenguaje natural",
+      "Visión por computadora - OCR",
+      "Procesamiento de documentos con Document Intelligence",
+      "Clasificación de imágenes"
+    ],
+    "correct": 2,
+    "explanation": "Azure AI Document Intelligence (anteriormente Form Recognizer) está diseñado específicamente para extraer información estructurada de documentos, entendiendo el diseño y la estructura de formularios y facturas, más allá del simple OCR."
+  },
+  {
+    "id": 34,
+    "domain": "Prompts y Completaciones",
+    "question": "Al trabajar con modelos de Azure OpenAI Service como GPT-4, proporciona instrucciones al modelo en forma de texto. ¿Cómo se llama esta entrada que proporciona al modelo?",
+    "options": [
+      "Completación (Completion)",
+      "Fine-tuning",
+      "Prompt",
+      "Embedding"
+    ],
+    "correct": 2,
+    "explanation": "Un prompt es la entrada de texto que proporciona al modelo de IA generativa para guiar su respuesta. La completación es la salida o respuesta generada por el modelo."
+  },
+  {
+    "id": 35,
+    "domain": "Azure AI Custom Vision",
+    "question": "Una organización de conservación de vida silvestre quiere entrenar un modelo personalizado para identificar especies específicas de aves en fotografías de campo. ¿Qué servicio de Azure AI es más apropiado?",
+    "options": [
+      "Azure AI Vision (servicio preentrenado)",
+      "Azure AI Custom Vision",
+      "Azure OpenAI Service",
+      "Azure Machine Learning sin visión especializada"
+    ],
+    "correct": 1,
+    "explanation": "Azure AI Custom Vision permite entrenar modelos de clasificación y detección de objetos personalizados con tus propias imágenes etiquetadas, ideal para casos de uso específicos como identificación de especies que no están en modelos preentrenados."
+  },
+  {
+    "id": 36,
+    "domain": "IA Conversacional",
+    "question": "Una compañía aérea quiere crear un asistente virtual que ayude a los clientes a reservar vuelos, cambiar reservas y responder preguntas frecuentes a través de su sitio web. ¿Qué tipo de carga de trabajo de IA describe mejor este escenario?",
+    "options": [
+      "Visión por computadora",
+      "IA conversacional (chatbot)",
+      "Minería de conocimiento",
+      "Detección de anomalías"
+    ],
+    "correct": 1,
+    "explanation": "La IA conversacional se utiliza para crear chatbots y asistentes virtuales que pueden mantener diálogos naturales con usuarios, entender intenciones y completar tareas como reservas o responder preguntas."
+  },
+  {
+    "id": 37,
+    "domain": "Embeddings y búsqueda semántica",
+    "question": "Está construyendo un sistema de búsqueda que debe encontrar documentos basándose en el significado de la consulta del usuario, no solo en coincidencias de palabras clave. ¿Qué concepto de IA generativa es más relevante?",
+    "options": [
+      "Fine-tuning",
+      "Embeddings y búsqueda vectorial",
+      "Síntesis de voz",
+      "Clasificación de texto"
+    ],
+    "correct": 1,
+    "explanation": "Los embeddings convierten texto en representaciones vectoriales numéricas que capturan el significado semántico. La búsqueda vectorial permite encontrar contenido similar basándose en el significado, no solo en coincidencias exactas de palabras."
+  },
+  {
+    "id": 38,
+    "domain": "IA Responsable - Confiabilidad y seguridad",
+    "question": "Un vehículo autónomo utiliza IA para tomar decisiones de conducción en tiempo real. ¿Qué principio de IA responsable es más crítico en este escenario?",
+    "options": [
+      "Transparencia",
+      "Confiabilidad y seguridad",
+      "Inclusividad",
+      "Privacidad"
+    ],
+    "correct": 1,
+    "explanation": "Confiabilidad y seguridad es el principio más crítico cuando los sistemas de IA operan en entornos donde las fallas pueden causar daño físico. Los vehículos autónomos deben funcionar de manera confiable y segura en todas las condiciones."
+  },
+  {
+    "id": 39,
+    "domain": "Azure AI Language - Extracción de frases clave",
+    "question": "Necesita analizar miles de artículos de noticias para identificar rápidamente los temas principales discutidos en cada artículo. ¿Qué capacidad de Azure AI Language es más útil?",
+    "options": [
+      "Análisis de sentimiento",
+      "Extracción de frases clave",
+      "Reconocimiento de entidades",
+      "Traducción de texto"
+    ],
+    "correct": 1,
+    "explanation": "La extracción de frases clave identifica automáticamente los conceptos y temas principales en un documento de texto, proporcionando un resumen rápido de los puntos más importantes discutidos."
+  },
+  {
+    "id": 40,
+    "domain": "Grounding en IA Generativa",
+    "question": "Al usar modelos de IA generativa como GPT-4, quiere asegurarse de que las respuestas estén basadas en sus propios documentos corporativos en lugar de solo el conocimiento del modelo. ¿Qué técnica debe implementar?",
+    "options": [
+      "Fine-tuning del modelo completo",
+      "Grounding con Retrieval Augmented Generation (RAG)",
+      "Solo ingeniería de prompts básica",
+      "Filtrado de contenido"
+    ],
+    "correct": 1,
+    "explanation": "Grounding con RAG (Retrieval Augmented Generation) combina la generación del modelo con la recuperación de información relevante de tus propios documentos, asegurando que las respuestas estén fundamentadas en tu conocimiento corporativo específico."
+  }
+]
