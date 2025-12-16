@@ -1,7 +1,7 @@
 [
   {
     "id": 21,
-    "domain": "IA Generativa - Azure OpenAI Service",
+    "domain": "IA Generativa en Azure",
     "question": "Una empresa quiere generar imágenes originales de productos a partir de descripciones de texto para su catálogo en línea. ¿Qué modelo de Azure OpenAI Service debe utilizar?",
     "options": ["GPT-4", "DALL-E", "GPT-3.5 Turbo", "Codex"],
     "correct": 1,
@@ -9,7 +9,7 @@
   },
   {
     "id": 22,
-    "domain": "Filtrado de Contenido y Seguridad",
+    "domain": "IA Generativa en Azure",
     "question": "Ha implementado un chatbot con Azure OpenAI Service y necesita evitar que genere contenido ofensivo o inapropiado. ¿Qué característica debe configurar?",
     "options": [
       "Ingeniería de prompts",
@@ -22,7 +22,7 @@
   },
   {
     "id": 23,
-    "domain": "Azure AI Language - NER",
+    "domain": "Procesamiento de Lenguaje Natural",
     "question": "Está procesando contratos legales y necesita extraer automáticamente nombres de personas, organizaciones y ubicaciones mencionadas. ¿Qué capacidad de Azure AI Language debe usar?",
     "options": [
       "Análisis de sentimiento",
@@ -35,7 +35,7 @@
   },
   {
     "id": 24,
-    "domain": "Azure Machine Learning - Conjuntos de datos",
+    "domain": "Fundamentos de Machine Learning",
     "question": "Al entrenar un modelo de machine learning, divide sus datos en dos conjuntos: uno para entrenar el modelo y otro para verificar su rendimiento. ¿Cómo se llama el segundo conjunto?",
     "options": [
       "Conjunto de características",
@@ -48,7 +48,7 @@
   },
   {
     "id": 25,
-    "domain": "Azure AI Vision - Detección de objetos",
+    "domain": "Visión por Computadora",
     "question": "Una tienda de comestibles quiere implementar un sistema que identifique y cuente automáticamente diferentes productos en los estantes a partir de imágenes de cámaras. ¿Qué tipo de solución de visión por computadora necesita?",
     "options": [
       "Clasificación de imágenes",
@@ -61,7 +61,7 @@
   },
   {
     "id": 26,
-    "domain": "Azure AI Speech - Traducción de voz",
+    "domain": "Procesamiento de Lenguaje Natural",
     "question": "Necesita desarrollar una aplicación de videoconferencia que traduzca automáticamente el habla de un participante en inglés a español en tiempo real. ¿Qué capacidad de Azure AI Speech es más apropiada?",
     "options": [
       "Reconocimiento de voz (Speech-to-Text)",
@@ -74,7 +74,7 @@
   },
   {
     "id": 27,
-    "domain": "IA Responsable - Privacidad y Seguridad",
+    "domain": "IA Responsable",
     "question": "Una aplicación de IA médica procesa datos sensibles de pacientes. ¿Cuál de los siguientes principios de IA responsable debe ser la prioridad máxima?",
     "options": [
       "Inclusividad",
@@ -87,7 +87,7 @@
   },
   {
     "id": 28,
-    "domain": "Fine-tuning de modelos",
+    "domain": "IA Generativa en Azure",
     "question": "Su organización quiere personalizar un modelo GPT de Azure OpenAI Service para que entienda terminología y contexto específicos de su industria. ¿Qué proceso debe realizar?",
     "options": [
       "Completación (Completion)",
@@ -100,7 +100,7 @@
   },
   {
     "id": 29,
-    "domain": "Azure AI Face - Detección facial",
+    "domain": "Visión por Computadora",
     "question": "Una aplicación de seguridad necesita detectar si hay personas presentes en una imagen de vigilancia y determinar sus características aproximadas como edad y emociones. ¿Qué servicio de Azure AI debe utilizar?",
     "options": [
       "Azure AI Vision",
@@ -113,7 +113,7 @@
   },
   {
     "id": 30,
-    "domain": "Clasificación vs Regresión",
+    "domain": "Fundamentos de Machine Learning",
     "question": "Un banco quiere predecir si un cliente solicitará un préstamo (sí o no) basándose en su historial financiero. ¿Qué tipo de problema de machine learning es este?",
     "options": [
       "Regresión",
@@ -126,7 +126,7 @@
   },
   {
     "id": 31,
-    "domain": "Azure AI Foundry - Catálogo de modelos",
+    "domain": "IA Generativa en Azure",
     "question": "Está explorando diferentes modelos de IA de código abierto para una tarea específica sin tener que entrenarlos desde cero. ¿Qué característica de Azure AI Foundry le permite hacer esto?",
     "options": [
       "Azure Machine Learning Studio",
@@ -139,7 +139,7 @@
   },
   {
     "id": 32,
-    "domain": "IA Responsable - Rendición de cuentas",
+    "domain": "IA Responsable",
     "question": "Una empresa implementa un sistema de IA para decisiones de contratación y establece un comité de supervisión humana para revisar las decisiones del sistema. ¿Qué principio de IA responsable representa esto?",
     "options": [
       "Transparencia",
@@ -152,20 +152,20 @@
   },
   {
     "id": 33,
-    "domain": "Procesamiento de documentos",
+    "domain": "Cargas de trabajo de IA",
     "question": "Una empresa necesita extraer automáticamente información estructurada de facturas (como números de factura, fechas, totales) de miles de documentos escaneados en diferentes formatos. ¿Qué tipo de carga de trabajo de IA es más apropiado?",
     "options": [
       "Procesamiento de lenguaje natural",
       "Visión por computadora - OCR",
-      "Procesamiento de documentos con Document Intelligence",
+      "Procesamiento de documentos",
       "Clasificación de imágenes"
     ],
     "correct": 2,
-    "explanation": "Azure AI Document Intelligence (anteriormente Form Recognizer) está diseñado específicamente para extraer información estructurada de documentos, entendiendo el diseño y la estructura de formularios y facturas, más allá del simple OCR."
+    "explanation": "El procesamiento de documentos con Azure AI Document Intelligence (anteriormente Form Recognizer) está diseñado específicamente para extraer información estructurada de documentos, entendiendo el diseño y la estructura de formularios y facturas, más allá del simple OCR."
   },
   {
     "id": 34,
-    "domain": "Prompts y Completaciones",
+    "domain": "IA Generativa en Azure",
     "question": "Al trabajar con modelos de Azure OpenAI Service como GPT-4, proporciona instrucciones al modelo en forma de texto. ¿Cómo se llama esta entrada que proporciona al modelo?",
     "options": [
       "Completación (Completion)",
@@ -178,7 +178,7 @@
   },
   {
     "id": 35,
-    "domain": "Azure AI Custom Vision",
+    "domain": "Visión por Computadora",
     "question": "Una organización de conservación de vida silvestre quiere entrenar un modelo personalizado para identificar especies específicas de aves en fotografías de campo. ¿Qué servicio de Azure AI es más apropiado?",
     "options": [
       "Azure AI Vision (servicio preentrenado)",
@@ -191,11 +191,11 @@
   },
   {
     "id": 36,
-    "domain": "IA Conversacional",
+    "domain": "Cargas de trabajo de IA",
     "question": "Una compañía aérea quiere crear un asistente virtual que ayude a los clientes a reservar vuelos, cambiar reservas y responder preguntas frecuentes a través de su sitio web. ¿Qué tipo de carga de trabajo de IA describe mejor este escenario?",
     "options": [
       "Visión por computadora",
-      "IA conversacional (chatbot)",
+      "IA conversacional",
       "Minería de conocimiento",
       "Detección de anomalías"
     ],
@@ -204,7 +204,7 @@
   },
   {
     "id": 37,
-    "domain": "Embeddings y búsqueda semántica",
+    "domain": "IA Generativa en Azure",
     "question": "Está construyendo un sistema de búsqueda que debe encontrar documentos basándose en el significado de la consulta del usuario, no solo en coincidencias de palabras clave. ¿Qué concepto de IA generativa es más relevante?",
     "options": [
       "Fine-tuning",
@@ -217,7 +217,7 @@
   },
   {
     "id": 38,
-    "domain": "IA Responsable - Confiabilidad y seguridad",
+    "domain": "IA Responsable",
     "question": "Un vehículo autónomo utiliza IA para tomar decisiones de conducción en tiempo real. ¿Qué principio de IA responsable es más crítico en este escenario?",
     "options": [
       "Transparencia",
@@ -230,7 +230,7 @@
   },
   {
     "id": 39,
-    "domain": "Azure AI Language - Extracción de frases clave",
+    "domain": "Procesamiento de Lenguaje Natural",
     "question": "Necesita analizar miles de artículos de noticias para identificar rápidamente los temas principales discutidos en cada artículo. ¿Qué capacidad de Azure AI Language es más útil?",
     "options": [
       "Análisis de sentimiento",
@@ -243,7 +243,7 @@
   },
   {
     "id": 40,
-    "domain": "Grounding en IA Generativa",
+    "domain": "IA Generativa en Azure",
     "question": "Al usar modelos de IA generativa como GPT-4, quiere asegurarse de que las respuestas estén basadas en sus propios documentos corporativos en lugar de solo el conocimiento del modelo. ¿Qué técnica debe implementar?",
     "options": [
       "Fine-tuning del modelo completo",
