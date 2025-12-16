@@ -1,7 +1,7 @@
 import {
   default as questions,
   default as questionsData,
-} from "../data/02-data.json";
+} from "../data/03-data.json";
 import useQuiz from "../hooks/useQuiz";
 import type { Question } from "../types";
 import OptionButton from "./OptionButton";
