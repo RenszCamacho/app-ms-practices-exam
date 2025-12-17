@@ -1,0 +1,392 @@
+[
+    {
+        "id": 101,
+        "domain": "Cargas de trabajo de IA",
+        "question": "A company employs a team of customer service agents to provide telephone and email support to customers. The company develops a webchat bot to provide automated answers to common customer queries. Which business benefit should the company expect as a result of creating the webchat bot solution?",
+        "options": [
+            "Increased sales",
+            "A reduced workload for the customer service agents",
+            "Improved product reliability",
+            "Higher customer churn"
+        ],
+        "correct": 1,
+        "explanation": "Automated chatbots reduce the number of repetitive queries handled by human agents, decreasing their workload."
+    },
+    {
+        "id": 102,
+        "domain": "Principios de IA responsable",
+        "question": "You build a machine learning model by using the automated machine learning user interface (UI). You need to ensure that the model meets the Microsoft transparency principle for responsible AI. What should you do?",
+        "options": [
+            "Set Validation type to Auto",
+            "Enable Explain best model",
+            "Set Primary metric to accuracy",
+            "Set Max concurrent iterations to 0"
+        ],
+        "correct": 1,
+        "explanation": "Enabling Explain best model allows users to understand how features influence predictions, supporting transparency."
+    },
+    {
+        "id": 103,
+        "domain": "Principios de Machine Learning",
+        "question": "A data scientist is evaluating a machine learning model and notices that it performs well on training data but poorly on new data. What is the most likely cause?",
+        "options": [
+            "Underfitting",
+            "Overfitting",
+            "Data normalization",
+            "Feature scaling"
+        ],
+        "correct": 1,
+        "explanation": "Overfitting occurs when a model learns training data too well and fails to generalize."
+    },
+    {
+        "id": 104,
+        "domain": "Azure Machine Learning",
+        "question": "You plan to build, train, and deploy a custom machine learning model with minimal code. Which Azure service should you use?",
+        "options": [
+            "Azure AI Vision",
+            "Azure OpenAI Service",
+            "Azure Machine Learning",
+            "Azure AI Language"
+        ],
+        "correct": 2,
+        "explanation": "Azure Machine Learning supports end-to-end ML workflows with low-code and no-code options."
+    },
+    {
+        "id": 105,
+        "domain": "Cargas de trabajo de IA",
+        "question": "A retail company wants to predict the number of items it will sell next month based on historical sales data. What type of machine learning task is this?",
+        "options": [
+            "Classification",
+            "Regression",
+            "Clustering",
+            "Anomaly detection"
+        ],
+        "correct": 1,
+        "explanation": "Predicting a numeric value is a regression task."
+    },
+    {
+        "id": 106,
+        "domain": "Visión por computadora",
+        "question": "A security system needs to identify the location of people within images captured by surveillance cameras. Which computer vision capability is required?",
+        "options": [
+            "Image classification",
+            "Optical character recognition (OCR)",
+            "Object detection",
+            "Image summarization"
+        ],
+        "correct": 2,
+        "explanation": "Object detection identifies and locates objects within an image."
+    },
+    {
+        "id": 107,
+        "domain": "Visión por computadora",
+        "question": "You need to extract printed text from scanned invoices stored as image files. Which Azure AI capability should you use?",
+        "options": [
+            "Image classification",
+            "Face detection",
+            "OCR",
+            "Object detection"
+        ],
+        "correct": 2,
+        "explanation": "OCR extracts text from images and scanned documents."
+    },
+    {
+        "id": 108,
+        "domain": "Procesamiento del lenguaje natural",
+        "question": "A company wants to automatically determine whether customer reviews are positive or negative. Which NLP task should be used?",
+        "options": [
+            "Entity recognition",
+            "Key phrase extraction",
+            "Sentiment analysis",
+            "Language detection"
+        ],
+        "correct": 2,
+        "explanation": "Sentiment analysis evaluates the emotional tone of text."
+    },
+    {
+        "id": 109,
+        "domain": "Procesamiento del lenguaje natural",
+        "question": "You need to identify names of organizations and locations mentioned in a news article. Which NLP capability should you use?",
+        "options": [
+            "Text classification",
+            "Entity recognition",
+            "Sentiment analysis",
+            "Text translation"
+        ],
+        "correct": 1,
+        "explanation": "Entity recognition extracts predefined entities such as names and locations."
+    },
+    {
+        "id": 110,
+        "domain": "Reconocimiento de voz",
+        "question": "A company wants to transcribe recorded customer support calls into text for analysis. Which Azure AI capability is required?",
+        "options": [
+            "Text-to-Speech",
+            "Speech-to-Text",
+            "Translator",
+            "Language understanding"
+        ],
+        "correct": 1,
+        "explanation": "Speech-to-Text converts spoken language into written text."
+    },
+    {
+        "id": 111,
+        "domain": "Reconocimiento de voz",
+        "question": "You need to generate spoken audio from written instructions for an accessibility solution. Which service should you use?",
+        "options": [
+            "Azure AI Vision",
+            "Azure AI Language",
+            "Azure AI Speech",
+            "Azure Machine Learning"
+        ],
+        "correct": 2,
+        "explanation": "Azure AI Speech provides Text-to-Speech functionality."
+    },
+    {
+        "id": 112,
+        "domain": "IA generativa",
+        "question": "A marketing team wants to automatically generate product descriptions based on short prompts. Which AI capability should be used?",
+        "options": [
+            "Image classification",
+            "Anomaly detection",
+            "Generative AI",
+            "Regression"
+        ],
+        "correct": 2,
+        "explanation": "Generative AI can create new text content from prompts."
+    },
+    {
+        "id": 113,
+        "domain": "IA generativa",
+        "question": "Which Azure service provides access to large language models such as GPT?",
+        "options": [
+            "Azure AI Language",
+            "Azure OpenAI Service",
+            "Azure AI Vision",
+            "Azure AI Speech"
+        ],
+        "correct": 1,
+        "explanation": "Azure OpenAI Service offers access to large language models."
+    },
+    {
+        "id": 114,
+        "domain": "IA generativa",
+        "question": "What is the primary risk when using generative AI trained on biased data?",
+        "options": [
+            "Improved accuracy",
+            "Unpredictable latency",
+            "Biased or unfair outputs",
+            "Reduced model size"
+        ],
+        "correct": 2,
+        "explanation": "Bias in training data can lead to biased outputs."
+    },
+    {
+        "id": 115,
+        "domain": "Principios de IA responsable",
+        "question": "Which responsible AI principle ensures that AI systems can be audited and understood by users?",
+        "options": [
+            "Fairness",
+            "Transparency",
+            "Privacy",
+            "Inclusiveness"
+        ],
+        "correct": 1,
+        "explanation": "Transparency focuses on explainability and understandability."
+    },
+    {
+        "id": 116,
+        "domain": "Principios de IA responsable",
+        "question": "A system allows human review before automated decisions are finalized. Which responsible AI principle does this support?",
+        "options": [
+            "Reliability",
+            "Accountability",
+            "Privacy",
+            "Fairness"
+        ],
+        "correct": 1,
+        "explanation": "Accountability ensures human oversight of AI decisions."
+    },
+    {
+        "id": 117,
+        "domain": "Principios de IA responsable",
+        "question": "Protecting personal data used to train AI models aligns with which principle?",
+        "options": [
+            "Transparency",
+            "Privacy and security",
+            "Fairness",
+            "Reliability"
+        ],
+        "correct": 1,
+        "explanation": "Privacy and security safeguard sensitive information."
+    },
+    {
+        "id": 118,
+        "domain": "Cargas de trabajo de IA",
+        "question": "A bank wants to identify unusual credit card transactions that may indicate fraud. Which AI workload is appropriate?",
+        "options": [
+            "Classification",
+            "Regression",
+            "Anomaly detection",
+            "Translation"
+        ],
+        "correct": 2,
+        "explanation": "Fraud detection commonly relies on anomaly detection."
+    },
+    {
+        "id": 119,
+        "domain": "Principios de Machine Learning",
+        "question": "Which dataset is typically used to evaluate a trained model's final performance?",
+        "options": [
+            "Training dataset",
+            "Validation dataset",
+            "Test dataset",
+            "Raw dataset"
+        ],
+        "correct": 2,
+        "explanation": "The test dataset evaluates final model performance."
+    },
+    {
+        "id": 120,
+        "domain": "Cargas de trabajo de IA",
+        "question": "A company wants to group customers based on purchasing behavior without predefined labels. What technique should be used?",
+        "options": [
+            "Classification",
+            "Regression",
+            "Clustering",
+            "Forecasting"
+        ],
+        "correct": 2,
+        "explanation": "Clustering groups data without labeled outcomes."
+    },
+    {
+        "id": 121,
+        "domain": "Azure AI services",
+        "question": "Which Azure AI service is best suited for analyzing intent in user-entered text?",
+        "options": [
+            "Azure AI Vision",
+            "Azure AI Language",
+            "Azure AI Speech",
+            "Azure AI Translator"
+        ],
+        "correct": 1,
+        "explanation": "Azure AI Language provides intent detection and text analysis."
+    },
+    {
+        "id": 122,
+        "domain": "IA generativa",
+        "question": "You want to generate images from natural language descriptions. Which capability is required?",
+        "options": [
+            "Image classification",
+            "Object detection",
+            "Generative AI",
+            "OCR"
+        ],
+        "correct": 2,
+        "explanation": "Generative AI can create images from text prompts."
+    },
+    {
+        "id": 123,
+        "domain": "Principios de Machine Learning",
+        "question": "What is the primary goal of feature engineering?",
+        "options": [
+            "Increase dataset size",
+            "Improve model performance",
+            "Reduce storage costs",
+            "Eliminate bias completely"
+        ],
+        "correct": 1,
+        "explanation": "Feature engineering improves model accuracy and generalization."
+    },
+    {
+        "id": 124,
+        "domain": "Cargas de trabajo de IA",
+        "question": "Which AI workload is used to recommend products based on user behavior?",
+        "options": [
+            "Computer vision",
+            "Recommendation systems",
+            "Speech recognition",
+            "OCR"
+        ],
+        "correct": 1,
+        "explanation": "Recommendation systems suggest items based on patterns."
+    },
+    {
+        "id": 125,
+        "domain": "Principios de IA responsable",
+        "question": "Ensuring an AI system performs consistently under different conditions relates to which principle?",
+        "options": [
+            "Fairness",
+            "Reliability and safety",
+            "Transparency",
+            "Inclusiveness"
+        ],
+        "correct": 1,
+        "explanation": "Reliability and safety ensure consistent and dependable behavior."
+    },
+    {
+        "id": 126,
+        "domain": "Reconocimiento de voz",
+        "question": "You want to translate spoken language in real time during a meeting. Which combination of capabilities is required?",
+        "options": [
+            "Speech-to-Text only",
+            "Text-to-Speech only",
+            "Speech-to-Text and Translator",
+            "Vision and Language"
+        ],
+        "correct": 2,
+        "explanation": "Speech-to-Text converts audio to text, then Translator converts languages."
+    },
+    {
+        "id": 127,
+        "domain": "IA generativa",
+        "question": "What is a prompt in the context of generative AI?",
+        "options": [
+            "A trained model",
+            "An input instruction given to the model",
+            "A dataset label",
+            "A model evaluation metric"
+        ],
+        "correct": 1,
+        "explanation": "A prompt guides the model's generated output."
+    },
+    {
+        "id": 128,
+        "domain": "Principios de Machine Learning",
+        "question": "Which metric is commonly used to evaluate classification models?",
+        "options": [
+            "Mean squared error",
+            "Accuracy",
+            "R-squared",
+            "Variance"
+        ],
+        "correct": 1,
+        "explanation": "Accuracy measures the proportion of correct predictions in classification."
+    },
+    {
+        "id": 129,
+        "domain": "Cargas de trabajo de IA",
+        "question": "Which scenario best represents a forecasting use case?",
+        "options": [
+            "Detecting fraudulent transactions",
+            "Predicting future sales trends",
+            "Grouping customers by behavior",
+            "Translating documents"
+        ],
+        "correct": 1,
+        "explanation": "Forecasting predicts future values based on historical data."
+    },
+    {
+        "id": 130,
+        "domain": "Azure AI services",
+        "question": "Which Azure AI service would you use to analyze handwritten notes?",
+        "options": [
+            "Azure AI Vision",
+            "Azure AI Speech",
+            "Azure AI Language",
+            "Azure OpenAI Service"
+        ],
+        "correct": 0,
+        "explanation": "Azure AI Vision includes OCR for printed and handwritten text."
+    }
+]
